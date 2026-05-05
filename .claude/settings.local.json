@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"https://api.scryfall.com/sets/sos\")",
+      "Bash(curl -s \"https://api.scryfall.com/sets/soa\")",
+      "Bash(mkdir -p /Users/cg/.claude/skills/mtg-deckbuilder/scripts /Users/cg/.claude/skills/mtg-deckbuilder/references)",
+      "Read(//Users/cg/.claude/**)"
+    ]
+  }
+}

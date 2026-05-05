@@ -1,0 +1,33 @@
+WITHERBLOOM (B/G) — Pests, Lifegain & Infusion
+================================================
+Plan: Bogwater Lumaret + every-creature triggers feed lifegain. Lifegain turns
+on Infusion and Pest Mascot's growth. Pests swarm wide; Old-Growth Educator and
+Pest Mascot scale the board. Grapple with Death is the killer common.
+
+Lands (17)
+4 Titan's Grave (SOS)            -- BG surveil land
+1 Deathcap Glade (SOS)           -- BG fast land
+1 Terramorphic Expanse (SOS)
+6 Forest                         -- basics, supply your own
+5 Swamp                          -- basics, supply your own
+
+Creatures (15)
+4 Bogwater Lumaret (SOS)         -- 1 life per creature ETB; engine
+4 Noxious Newt (SOS)             -- deathtouch + taps for G
+3 Pest Mascot (SOS)              -- trample, grows on lifegain
+2 Old-Growth Educator (SOS)      -- vig/reach; Infusion = +2 counters
+1 Blech, Loafing Pest (SOS)      -- counters on every Pest on lifegain
+1 Hungry Graffalon (SOS)         -- reach + Increment late
+
+Spells (8)
+4 Grapple with Death (SOS)       -- premium kill + 1 life
+3 Send in the Pest (SOS)         -- discard + lifelinky Pest token
+1 Witherbloom Charm (SOS)        -- swiss-army (sac/draw, 5 life, kill MV<=2)
+
+Sideboard / flex options from your pool:
+- Cauldron of Essence: aristocrat engine if you go heavier sac
+- Essenceknit Scholar (BB G): finisher; cut a 4-drop for it
+- Glorious Decay: vs flyers / artifacts
+- Studious First-Year // Rampant Growth: ramp if mana stutters
+- Vastlands Scavenger // Bind to Life: 5-drop with reach + lifegain
+- Culling Ritual: vs token/aggro decks

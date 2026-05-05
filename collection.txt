@@ -1,0 +1,175 @@
+
+=== B (9 cards, 9 unique) ===
+  1x [C] Burrog Banemaker - {B} 1/1 - Creature — Frog Warlock
+      Deathtouch | {1}{B}: This creature gets +1/+1 until end of turn.
+  1x [U] Dissection Practice - {B} - Instant
+      Target opponent loses 1 life and you gain 1 life. | Up to one target creature gets +1/+1 until end of turn. | Up to one target creature gets -1/-1 until end of turn.
+  1x [U] Lecturing Scornmage - {B} 1/1 - Creature — Human Warlock
+      Repartee — Whenever you cast an instant or sorcery spell that targets a creature, put a +1/+1 counter on this creature.
+  1x [C] Send in the Pest - {1}{B} - Sorcery
+      Each opponent discards a card. You create a 1/1 black and green Pest creature token with "Whenever this token attacks, you gain 1 life."
+  1x [C] Adventurous Eater // Have a Bite - {2}{B} // {B} 3/2 - Creature — Human Warlock // Sorcery
+  1x [C] Ulna Alley Shopkeep - {2}{B} 2/3 - Creature — Goblin Warlock
+      Menace (This creature can't be blocked except by two or more creatures.) | Infusion — This creature gets +2/+0 as long as you gained life this turn.
+  1x [C] Wander Off - {3}{B} - Instant
+      Exile target creature.
+  1x [U] Scathing Shadelock // Venomous Words - {4}{B} // {B} 4/6 - Creature — Snake Warlock // Sorcery
+  1x [C] Sneering Shadewriter - {4}{B} 3/3 - Creature — Vampire Warlock
+      Flying | When this creature enters, each opponent loses 2 life and you gain 2 life.
+
+=== BG (4 cards, 4 unique) ===
+  1x [C] Grapple with Death - {1}{B}{G} - Sorcery
+      Destroy target artifact or creature. You gain 1 life.
+  1x [C] Pest Mascot - {1}{B}{G} 2/3 - Creature — Pest Ape
+      Trample | Whenever you gain life, put a +1/+1 counter on this creature.
+  1x [U] Old-Growth Educator - {2}{B}{G} 4/4 - Creature — Treefolk Druid
+      Vigilance, reach | Infusion — When this creature enters, put two +1/+1 counters on it if you gained life this turn.
+  1x [U] Root Manipulation - {3}{B}{G} - Sorcery
+      Until end of turn, creatures you control get +2/+2 and gain menace and "Whenever this creature attacks, you gain 1 life." (A creature with menace can't be blocked except by two or more creatures.)
+
+=== BW (3 cards, 3 unique) ===
+  1x [U] Scolding Administrator - {W}{B} 2/2 - Creature — Dwarf Cleric
+      Menace (This creature can't be blocked except by two or more creatures.) | Repartee — Whenever you cast an instant or sorcery spell that targets a creature, put a +1/+1 counter on this creature. | When this creature dies, if it had counters on it, put those counters on up to one target creature.
+  1x [U] Silverquill Charm - {W}{B} - Instant
+      Choose one — | • Put two +1/+1 counters on target creature. | • Exile target creature with power 2 or less. | • Each opponent loses 3 life and you gain 3 life.
+  1x [R] Conciliator's Duelist - {W}{W}{B}{B} 4/3 - Creature — Kor Warlock
+      When this creature enters, draw a card. Each player loses 1 life. | Repartee — Whenever you cast an instant or sorcery spell that targets a creature, exile up to one target creature. Return that card to the battlefield under its owner's control at the beginning of the next end step.
+
+=== C (3 cards, 3 unique) ===
+  1x [C] Potioner's Trove - {3} - Artifact
+      {T}: Add one mana of any color. | {T}: You gain 2 life. Activate only if you've cast an instant or sorcery spell this turn.
+  1x [C] Biblioplex Tomekeeper - {4} 3/4 - Artifact Creature — Construct
+      When this creature enters, choose up to one — | • Target creature becomes prepared. (Only creatures with prepare spells can become prepared.) | • Target creature becomes unprepared.
+  1x [U] Transcendent Archaic - {7} 6/6 - Creature — Avatar
+      Vigilance | Converge — When this creature enters, you may draw X cards, where X is the number of colors of mana spent to cast this spell. If you draw one or more cards this way, discard two cards.
+
+=== G (12 cards, 12 unique) ===
+  1x [U] Giant Growth - {G} - Instant
+      Target creature gets +3/+3 until end of turn.
+  1x [C] Wild Hypothesis - {X}{G} - Sorcery
+      Create a 0/0 green and blue Fractal creature token. Put X +1/+1 counters on it. | Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)
+  1x [C] Mindful Biomancer - {1}{G} 2/2 - Creature — Dryad Druid
+      When this creature enters, you gain 1 life. | {2}{G}: This creature gets +2/+2 until end of turn. Activate only once each turn.
+  1x [C] Noxious Newt - {1}{G} 1/2 - Creature — Salamander
+      Deathtouch | {T}: Add {G}.
+  1x [U] Chelonian Tackle - {2}{G} - Sorcery
+      Target creature you control gets +0/+10 until end of turn. Then it fights up to one target creature an opponent controls. (Each deals damage equal to its power to the other.)
+  1x [U] Emil, Vastlands Roamer - {2}{G} 3/3 - Legendary Creature — Elf Druid
+      Creatures you control with +1/+1 counters on them have trample. | {4}{G}, {T}: Create a 0/0 green and blue Fractal creature token. Put X +1/+1 counters on it, where X is the number of differently named lands you control.
+  1x [U] Emil, Vastlands Roamer - {2}{G} 3/3 - Legendary Creature — Elf Druid
+      Creatures you control with +1/+1 counters on them have trample. | {4}{G}, {T}: Create a 0/0 green and blue Fractal creature token. Put X +1/+1 counters on it, where X is the number of differently named lands you control.
+  1x [U] Aberrant Manawurm - {3}{G} 2/5 - Creature — Wurm
+      Trample | Whenever you cast an instant or sorcery spell, this creature gets +X/+0 until end of turn, where X is the amount of mana spent to cast that spell.
+  1x [C] Hungry Graffalon - {3}{G} 3/4 - Creature — Giraffe
+      Reach | Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)
+  1x [U] Pestbrood Sloth - {3}{G} 4/4 - Creature — Plant Sloth
+      Reach | When this creature dies, create two 1/1 black and green Pest creature tokens with "Whenever this token attacks, you gain 1 life."
+  1x [U] Additive Evolution - {3}{G}{G} - Enchantment
+      When this enchantment enters, create a 0/0 green and blue Fractal creature token. Put three +1/+1 counters on it. | At the beginning of combat on your turn, put a +1/+1 counter on target creature you control. It gains vigilance until end of turn.
+  1x [C] Tenured Concocter - {4}{G} 4/5 - Creature — Troll Druid
+      Vigilance | Whenever this creature becomes the target of a spell or ability an opponent controls, you may draw a card. | Infusion — This creature gets +2/+0 as long as you gained life this turn.
+
+=== GU (5 cards, 5 unique) ===
+  1x [C] Paradox Gardens -  - Land
+      This land enters tapped. | {T}: Add {G} or {U}. | {2}{G}{U}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+  1x [C] Paradox Gardens -  - Land
+      This land enters tapped. | {T}: Add {G} or {U}. | {2}{G}{U}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+  1x [C] Pterafractyl - {X}{G}{U} 1/0 - Creature — Dinosaur Fractal
+      Flying | This creature enters with X +1/+1 counters on it. | When this creature enters, you gain 2 life.
+  1x [U] Paradox Surveyor - {G}{G/U}{U} 3/3 - Creature — Elf Druid
+      Reach | When this creature enters, look at the top five cards of your library. You may reveal a land card or a card with {X} in its mana cost from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+  1x [C] Fractal Mascot - {4}{G}{U} 6/6 - Creature — Fractal Elk
+      Trample | When this creature enters, tap target creature an opponent controls. Put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)
+
+=== R (11 cards, 11 unique) ===
+  1x [U] Bulk Up - {1}{R} - Instant
+      Double target creature's power until end of turn. | Flashback {4}{R}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)
+  1x [M] Emeritus of Conflict // Lightning Bolt - {1}{R} // {R} 2/2 - Creature — Human Wizard // Instant
+  1x [U] Blazing Firesinger // Seething Song - {2}{R} // {2}{R} 2/3 - Creature — Dwarf Bard // Instant
+  1x [U] Charging Strifeknight - {2}{R} 3/3 - Creature — Spirit Knight
+      Haste | {T}, Discard a card: Draw a card.
+  1x [C] Rubble Rouser - {2}{R} 1/4 - Creature — Dwarf Sorcerer
+      When this creature enters, you may discard a card. If you do, draw a card. | {T}, Exile a card from your graveyard: Add {R}. When you do, this creature deals 1 damage to each opponent.
+  1x [C] Seize the Spoils - {2}{R} - Sorcery
+      As an additional cost to cast this spell, discard a card. | Draw two cards and create a Treasure token. (It's an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+  1x [U] Archaic's Agony - {4}{R} - Sorcery
+      Converge — Archaic's Agony deals X damage to target creature, where X is the number of colors of mana spent to cast this spell. Exile cards from the top of your library equal to the excess damage dealt to that creature this way. You may play those cards until the end of your next turn.
+  1x [C] Heated Argument - {4}{R} - Instant
+      Heated Argument deals 6 damage to target creature. You may exile a card from your graveyard. If you do, Heated Argument also deals 2 damage to that creature's controller.
+  1x [C] Rearing Embermare - {4}{R} 4/5 - Creature — Horse Beast
+      Reach, haste
+  1x [R] Magmablood Archaic - {2/R}{2/R}{2/R} 2/2 - Creature — Avatar
+      Trample, reach | Converge — This creature enters with a +1/+1 counter on it for each color of mana spent to cast it. | Whenever you cast an instant or sorcery spell, creatures you control get +1/+0 until end of turn for each color of mana spent to cast that spell.
+  1x [C] Zealous Lorecaster - {5}{R} 4/4 - Creature — Giant Sorcerer
+      When this creature enters, return target instant or sorcery card from your graveyard to your hand.
+
+=== RU (7 cards, 7 unique) ===
+  1x [C] Spectacle Summit -  - Land
+      This land enters tapped. | {T}: Add {U} or {R}. | {2}{U}{R}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+  1x [C] Spectacle Summit -  - Land
+      This land enters tapped. | {T}: Add {U} or {R}. | {2}{U}{R}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+  1x [C] Spectacle Summit -  - Land
+      This land enters tapped. | {T}: Add {U} or {R}. | {2}{U}{R}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+  1x [U] Sanar, Unfinished Genius // Wild Idea - {U}{R} // {3}{U}{R} 0/4 - Legendary Creature — Goblin Sorcerer // Sorcery
+  1x [U] Abstract Paintmage - {U}{U/R}{R} 2/2 - Creature — Djinn Sorcerer
+      At the beginning of your first main phase, add {U}{R}. Spend this mana only to cast instant and sorcery spells.
+  1x [C] Stadium Tidalmage - {2}{U}{R} 4/4 - Creature — Djinn Sorcerer
+      Whenever this creature enters or attacks, you may draw a card. If you do, discard a card.
+  1x [C] Visionary's Dance - {5}{U}{R} - Sorcery
+      Create two 3/3 blue and red Elemental creature tokens with flying. | {2}, Discard this card: Look at the top two cards of your library. Put one of them into your hand and the other into your graveyard.
+
+=== RW (6 cards, 6 unique) ===
+  1x [R] Hardened Academic - {R}{W} 2/1 - Creature — Bird Cleric
+      Flying, haste | Discard a card: This creature gains lifelink until end of turn. | Whenever one or more cards leave your graveyard, put a +1/+1 counter on target creature you control.
+  1x [C] Pursue the Past - {R}{W} - Sorcery
+      You gain 2 life. You may discard a card. If you do, draw two cards. | Flashback {2}{R}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)
+  1x [U] Practiced Scrollsmith - {R}{R/W}{W} 3/2 - Creature — Dwarf Cleric
+      First strike | When this creature enters, exile target noncreature, nonland card from your graveyard. Until the end of your next turn, you may cast that card.
+  1x [R] Suspend Aggression - {1}{R}{W} - Instant
+      Exile target nonland permanent and the top card of your library. For each of those cards, its owner may play it until the end of their next turn.
+  1x [R] Ark of Hunger - {2}{R}{W} - Artifact
+      Whenever one or more cards leave your graveyard, this artifact deals 1 damage to each opponent and you gain 1 life. | {T}: Mill a card. You may play that card this turn.
+  1x [C] Wilt in the Heat - {2}{R}{W} - Instant
+      This spell costs {2} less to cast if one or more cards left your graveyard this turn. | Wilt in the Heat deals 5 damage to target creature. If that creature would die this turn, exile it instead.
+
+=== U (11 cards, 11 unique) ===
+  1x [C] Chase Inspiration - {U} - Instant
+      Target creature you control gets +0/+3 and gains hexproof until end of turn. (It can't be the target of spells or abilities your opponents control.)
+  1x [U] Fractal Anomaly - {U} - Instant
+      Create a 0/0 green and blue Fractal creature token and put X +1/+1 counters on it, where X is the number of cards you've drawn this turn.
+  1x [U] Spell Pierce - {U} - Instant
+      Counter target noncreature spell unless its controller pays {2}.
+  1x [U] Disdainful Stroke - {1}{U} - Instant
+      Counter target spell with mana value 4 or greater.
+  1x [C] Hydro-Channeler - {1}{U} 1/3 - Creature — Merfolk Wizard
+      {T}: Add {U}. Spend this mana only to cast an instant or sorcery spell. | {1}, {T}: Add one mana of any color. Spend this mana only to cast an instant or sorcery spell.
+  1x [C] Hydro-Channeler - {1}{U} 1/3 - Creature — Merfolk Wizard
+      {T}: Add {U}. Spend this mana only to cast an instant or sorcery spell. | {1}, {T}: Add one mana of any color. Spend this mana only to cast an instant or sorcery spell.
+  1x [C] Landscape Painter // Vibrant Idea - {1}{U} // {4}{U} 2/1 - Creature — Merfolk Wizard // Sorcery
+  1x [C] Textbook Tabulator - {2}{U} 0/3 - Creature — Frog Wizard
+      Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.) | When this creature enters, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the
+  1x [C] Spellbook Seeker // Careful Study - {3}{U} // {U} 3/3 - Creature — Bird Wizard // Sorcery
+  1x [C] Spellbook Seeker // Careful Study - {3}{U} // {U} 3/3 - Creature — Bird Wizard // Sorcery
+  1x [C] Spellbook Seeker // Careful Study - {3}{U} // {U} 3/3 - Creature — Bird Wizard // Sorcery
+
+=== W (12 cards, 12 unique) ===
+  1x [C] Elite Interceptor // Rejoinder - {W} // {1}{W} 1/2 - Creature — Human Wizard // Sorcery
+  1x [C] Elite Interceptor // Rejoinder - {W} // {1}{W} 1/2 - Creature — Human Wizard // Sorcery
+  1x [U] Duty Beyond Death - {1}{W} - Instant
+      As an additional cost to cast this spell, sacrifice a creature. | Creatures you control gain indestructible until end of turn. Put a +1/+1 counter on each creature you control. (Damage and effects that say "destroy" don't destroy those creatures.)
+  1x [U] Ennis, Debate Moderator - {1}{W} 1/1 - Legendary Creature — Human Cleric
+      When Ennis enters, exile up to one other target creature you control. Return that card to the battlefield under its owner's control at the beginning of the next end step. | At the beginning of your end step, if one or more cards were put into exile this turn, put a +1/+1 counter on Ennis.
+  1x [C] Rapier Wit - {1}{W} - Instant
+      Tap target creature. If it's your turn, put a stun counter on it. (If a permanent with a stun counter would become untapped, remove one from it instead.) | Draw a card.
+  1x [U] Repel Calamity - {1}{W} - Instant
+      Destroy target creature with power or toughness 4 or greater.
+  1x [C] Rehearsed Debater - {2}{W} 3/3 - Creature — Djinn Bard
+      Vigilance | Repartee — Whenever you cast an instant or sorcery spell that targets a creature, this creature gets +1/+1 until end of turn.
+  1x [C] Rehearsed Debater - {2}{W} 3/3 - Creature — Djinn Bard
+      Vigilance | Repartee — Whenever you cast an instant or sorcery spell that targets a creature, this creature gets +1/+1 until end of turn.
+  1x [C] Eager Glyphmage - {3}{W} 3/3 - Creature — Cat Cleric
+      When this creature enters, create a 1/1 white and black Inkling creature token with flying.
+  1x [C] Honorbound Page // Forum's Favor - {3}{W} // {W} 3/3 - Creature — Cat Cleric // Sorcery
+  1x [C] Honorbound Page // Forum's Favor - {3}{W} // {W} 3/3 - Creature — Cat Cleric // Sorcery
+  1x [U] Primary Research - {4}{W} - Enchantment
+      When this enchantment enters, return target nonland permanent card with mana value 3 or less from your graveyard to the battlefield. | At the beginning of your end step, if a card left your graveyard this turn, draw a card.

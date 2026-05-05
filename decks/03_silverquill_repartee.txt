@@ -1,0 +1,42 @@
+SILVERQUILL (W/B) — Repartee, Inklings & Surveil
+================================================
+Plan: Cheap targeted removal (Last Gasp, Bitter Triumph, Repel Calamity) doubles
+as Repartee triggers, growing your creatures and making evasive Inkling tokens.
+Surveil fills the bin to enable Practiced Scrollsmith and Stirring Honormancer.
+Ral Zarek closes games or reanimates.
+
+Lands (17)
+5 Forum of Amity (SOS)           -- WB surveil land
+1 Terramorphic Expanse
+6 Plains
+5 Swamp
+
+Creatures (14)
+1 Inkling Mascot (SOS)           -- Repartee flying + surveil
+1 Imperious Inkmage (SOS)        -- vig, surveil 2 ETB
+1 Snooping Page (SOS)            -- Repartee unblockable, draws on hit
+1 Lecturing Scornmage (SOS)      -- Repartee +1/+1
+1 Melancholic Poet (SOS)         -- Repartee drain
+1 Informed Inkwright (SOS)       -- Repartee makes Inkling
+2 Rehearsed Debater (SOS)        -- Repartee +1/+1
+1 Inkshape Demonstrator (SOS)    -- Repartee +1/+0 lifelink
+2 Eager Glyphmage (SOS)          -- ETB Inkling
+2 Ascendant Dustspeaker (SOS)    -- 4/3 flyer + counter + GY exile
+1 Stirring Honormancer (SOS)     -- impulse-draws X creatures
+
+Spells (9)
+4 Last Gasp (SOS)                -- core removal + Repartee enabler
+1 Silverquill Charm (SOS)        -- 2 counters / exile / drain
+1 Bitter Triumph (SOA)           -- removes anything
+1 Repel Calamity (SOA)           -- big-creature kill
+1 Harsh Annotation (SOS)         -- kill creature, give opp tiny token
+1 Ral Zarek, Guest Lecturer (SOS) -- mythic engine, surveil/discard/reanimate
+
+Flex / alternatives:
+- Graduation Day: cheap repeated +1/+1 enabler
+- Rapier Wit: tap+stun+draw, also a Repartee trigger
+- Daydream + flashback: blink for counters
+- Stone Docent (2): GY exile, lifegain, surveil
+- Cheerful Osteomancer // Raise Dead: 4-drop with reanimate adventure
+- Render Speechless: discard + 2 counters
+- Mage Tower Referee: 2-mana 0/0 that grows on multicolor casts (most cards)

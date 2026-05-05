@@ -1,0 +1,55 @@
+CONSTRUCTED #3 — Quandrix Fractal Ramp (G/U)
+=============================================
+Why this is your third-best build:
+- 4 Pterafractyl + 4 Fractal Mascot + 4 Aberrant Manawurm: three different
+  4-of finishers on three different axes (X-spell flyer, 6/6 trampler with
+  stun ETB, instant/sorcery-pumped trampler).
+- 4 Embrace the Paradox is the best card-draw spell in your collection
+  (3GU draw 3 + free land drop) — a true 4-of build-around.
+- Increment is everywhere: Tabulator, Cuboid Colony, Surveyor, Manawurm,
+  Pterafractyl. Every spell you cast matters.
+
+Mainboard (60)
+--------------
+Lands (24)
+4 Paradox Gardens (SOS)
+1 Dreamroot Cascade (SOS)
+2 Terramorphic Expanse (SOS)
+9 Forest
+8 Island
+
+Creatures (22)
+4 Pterafractyl (SOS)             -- X flying, X counters, gain 2
+4 Fractal Mascot (SOS)           -- 6/6 trample, ETB tap+stun
+4 Aberrant Manawurm (SOS)        -- trample + spell-fueled +X/+0
+3 Paradox Surveyor (SOS)         -- reach, ETB tutor X-spell or land
+2 Cuboid Colony (SOS)            -- flash flying trample, Increment
+2 Textbook Tabulator (SOS)       -- surveil 2, Increment
+2 Hungry Graffalon (SOS)         -- mono-G reach + Increment, splashable
+1 Geometer's Arthropod (SOS)     -- card selection on every X spell
+
+Spells (14)
+4 Embrace the Paradox (SOS)      -- the 4-of build-around (5-mana draw 3)
+3 Quandrix Charm (SOS)           -- counter / kill enchant / 5/5
+3 Wild Hypothesis (SOS)          -- X Fractal + surveil 2
+2 Growth Curve (SOS)             -- +1 then double; lethal w/ Pterafractyl
+2 Mind into Matter (SOS)         -- X cards + cheat in a permanent
+
+Sideboard (15)
+3 Glorious Decay (SOS)           -- artifact / 4-dmg flyer / GY exile
+2 Disdainful Stroke (SOA)        -- vs ramp / huge spells
+2 Essence Scatter (SOS)          -- vs creature decks
+2 Pick Your Poison (SOA)         -- vs flyers / enchants / artifacts
+2 Fractalize (SOS)               -- vs giant creatures (turn into 1/1)
+2 Royal Treatment (SOA)          -- protection / Role for Increment
+1 Wild Hypothesis (SOS)          -- 4th copy
+1 Mathemagics (SOS)              -- ceiling vs control
+
+Notes
+-----
+- The deck plays like a tempo-ramp hybrid. Cast small spells T2-3 to grow
+  Tabulator/Manawurm/Surveyor, then cast X spells at 5+ mana for huge swings.
+- Embrace the Paradox at the end of opponent's turn into a topdecked land
+  is one of the best plays in the deck — keep one open whenever possible.
+- Pterafractyl for X=4 is a 5/5 flyer with 2 life for 6 mana; for X=5 it's
+  6/6 flyer for 7. Combined with Growth Curve (then double) it's lethal.

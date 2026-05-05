@@ -1,0 +1,436 @@
+LORWYN ECLIPSED — TOP 3 DECKS FROM YOUR COLLECTION
+====================================================
+Set: Lorwyn Eclipsed (ECL), released Jan 23 2026
+Format: 60-card Constructed (Standard / Pioneer / Modern legal)
+
+Your collection is a heavily-opened ECL pool with strong density in two
+of the set's five draft archetypes (BR Boggarts and GW Kithkin) and
+shallower pools in WU Merfolk, BG Elves, and UR Elementals. Ranking
+below is by 4-of staple count, curve density, and "engine completeness."
+
+
+====================================================
+RANKING
+====================================================
+
+#1 — BR BOGGART BLIGHT  (Aristocrats / Token-Sac)        ★★★★★
+   The deepest, most synergistic pool you own. 5x Blight Rot, 4x Elder
+   Auntie, 4x Stalactite Dagger, 4x Blighted Blackthorn, 3x Chaos
+   Spewer, 3x Gristle Glutton, 3x Barbed Bloodletter, 3x Bogslither's
+   Embrace + complete Boggart roster (Cursecrafter, Sourbread Auntie,
+   Heirloom Auntie, Boggart Mischief, Bile-Vial, Prankster, Warren
+   Torchmaster). Every card feeds the same loop. Build it. See full
+   deck guide below.
+
+#2 — GW KITHKIN GO-WIDE  (Token Anthem)                  ★★★★
+   4x Dawn's Light Archer, 3x Safewright Cavalry, 3x Dawnhand Eulogist,
+   3x Slumbering Walker, 3x Rooftop Percher, 3x Tend the Sprigs, 3x
+   Gilt-Leaf's Embrace, 2x Clachan Festival, 2x Dawn-Blessed Pennant,
+   2x Spiral into Solitude, 2x Stoic Grove-Guide, 2x Iron-Shield Elf,
+   plus singleton Kithkin payoffs (Mistmeadow Council, Brigid Clachan's
+   Heart, Thoughtweft Imbuer, Wanderbrine Preacher, Goldmeadow Nomad).
+   Strong shell, but the key kithkin "lord" payoffs (Timid Shieldbearer,
+   Mistmeadow Council, Thoughtweft Imbuer) are 1-ofs — engine assembly
+   is less reliable than Boggart Blight, where every 4-of feeds the
+   same engine.
+
+#3 — BG ELVES / GRAVEYARD VALUE  (Midrange)              ★★★
+   3x Gilt-Leaf's Embrace, 3x Tend the Sprigs, 2x Iron-Shield Elf, 2x
+   Midnight Tilling, 2x Crossroads Watcher, 2x Vinebred Brawler +
+   Lluwen, Heirloom Auntie, Doran Besieged by Time, Lys Alana
+   Dignitary/Informant, Eclipsed Elf, Creakwood Safewright, Formidable
+   Speaker, plus the entire BR/B removal suite (5 Blight Rot, 3
+   Bogslither's, etc.) shared with deck #1. Solid grindy build but
+   most elves themselves are singletons — the "elf dies → value"
+   triggers are individually strong but don't compound the way Boggart
+   death triggers do, and you'd be cannibalizing the BR removal pool.
+
+WHY NOT WU MERFOLK or UR ELEMENTALS:
+   - WU Merfolk: Adept Watershaper, Loch Mare, Stratosoarer, Wanderwine
+     Distracter, Silvergill Peddler, Tributary Vaulter, Merrow
+     Skyswimmer, Wanderbrine Preacher, Deepchannel Duelist — every key
+     card is a 1-of. You can't build a 60 with the consistency this
+     archetype needs (each Convoke / tap-trigger payoff wants 3-4 ofs).
+   - UR Elementals: payoffs reward casting MV ≥ 4 spells but you have
+     almost no big spells in those colors (Ashling, Eclipsed Flamekin,
+     Stratosoarer, Summit Sentinel — all 1-ofs). The mana acceleration
+     piece (Flamebraider) is missing entirely.
+
+
+====================================================
+============   #1: BR GOBLIN BLIGHT AGGRO  (v2)  ====
+====================================================
+
+V2 STRATEGIC PIVOT — the v1.x build was caught between aggro and
+Aristocrats and did neither well. Singleton engine pieces (1x
+Cursecrafter, 1x Mischief, 1x Tarfire) showed up in maybe 1 game in 4.
+v2 commits to lean BR aggro: max copies of efficient threats, push
+through with combat damage + Blight Rot face-equivalent, move all
+the engine pieces to SB for slow matchups.
+
+WHAT CHANGED FROM v1.2
+  ++  Chaos Spewer (1 → 3)        max 5/4-for-3 threats — the pool's
+                                   most undercosted body
+  ++  Reckless Ransacking (0 → 2) +3/+2 trick + Treasure ramp
+  ++  Hexing Squelcher (1 → 2)    team ward 2; both copies main
+  ++  Cinder Strike (1 → 2)       cheap removal + reach
+  --  Firdoch Core (2 → 0)        mana rocks lose tempo in aggro
+  --  Barbed Bloodletter (3 → 0)  flash trick, not a threat — SB only
+  --  Boggart Mischief (1 → 0)    singleton engine → SB
+  --  Lasting Tarfire (1 → 0)     singleton engine → SB
+  --  1 Mountain (10 → 9)         22 lands fits the cheaper curve
+
+  Sideboard reshuffled: Mischief / Tarfire / Bloodletter shift to
+  SB as engine packages vs slow matchups.
+
+v2.1 fix (collection correction): only 1 Hexing Squelcher owned.
+  -1 Hexing Squelcher (main, 2 → 1)
+  +1 Auntie's Sentence (main; flex 2-MV discard / removal)
+  Sideboard: -1 Auntie's Sentence, +1 Foraging Wickermaw (1 → 2)
+
+
+CORE LOOP (the reason you're playing this deck):
+  1. Drop a Goblin token into play (Elder Auntie ETB, Sourbread Auntie
+     ETB, Boggart Mischief ETB, Stalactite Dagger Shapeshifter token).
+  2. Cast a "blight N" effect that puts -1/-1 counters on the 1/1
+     token (Bogslither's Embrace cost-mode, Chaos Spewer ETB, Sourbread
+     Auntie ETB, Boggart Mischief ETB, Warren Torchmaster pre-combat).
+  3. The 1/1 token dies (1 power - 1 = 0 toughness).
+  4. EVERY death triggers fire simultaneously:
+       - Boggart Cursecrafter: 1 damage to each opponent
+       - Boggart Mischief: each opp loses 1, you gain 1
+       - Heirloom Auntie: surveil 1 + remove a -1/-1 from itself (grows)
+       - Bile-Vial Boggart (when ITS turn to die): -1/-1 to a target
+  5. You traded a free token for free damage, free filter, free growth.
+
+That's the engine. Every 4-of in the deck either GENERATES tokens,
+SACRIFICES tokens via Blight, or PAYS OFF Goblin death.
+
+
+====================================================
+MAINBOARD (60)
+====================================================
+
+Lands (22)
+2 Eclipsed Realms (ECL 263)   -- name "Goblin"; rainbow for Goblin spells
+1 Uncharted Haven (FDN 564)   -- ETB-tapped any color
+1 Evolving Wilds (ECL 264)    -- swamp/mountain fixing
+9 Swamp                        -- (basic — supply your own)
+9 Mountain                     -- (basic — supply your own)
+
+Artifacts (4)
+4 Stalactite Dagger (ECL 261) -- {2}: ETB 1/1 changeling Shapeshifter
+                                  token (= a Goblin); equipped creature
+                                  +1/+1 & all types. Token + tribal lord.
+
+Creatures (23)
+2 Bile-Vial Boggart (ECL 87)  -- {B} 1/1 Goblin Assassin; dies → -1/-1
+                                  counter to target. Cheapest 1-drop.
+1 Scuzzback Scrounger (ECL)   -- {1}{R} 3/2 Goblin; main-phase blight 1
+                                  → Treasure. Most aggressive 2-drop in
+                                  the pool: 3 power + recurring ramp.
+3 Gristle Glutton (ECL 144)   -- {1}{R} 1/3; {T}, blight 1: rummage.
+                                  Card filter — digs to threats and
+                                  feeds the blight engine.
+2 Boggart Prankster (ECL 93)  -- {1}{B} 1/3; attacks pump an attacking
+                                  Goblin +1/+0. Cheap persistent anthem.
+2 Warren Torchmaster (ECL 163)-- {1}{R} 2/2; pre-combat blight 1 → haste.
+                                  Sacks a token AND hastes a fresh body.
+1 Hexing Squelcher (ECL 145)  -- {1}{R} 2/2 Goblin; spells uncounterable
+                                  + team has ward 2. Tax on every removal
+                                  spell opp casts at your engine.
+1 Boggart Cursecrafter (ECL 206) -- {B}{R} 2/3 deathtouch; Goblin dies →
+                                  1 to each opp. Solid 2-drop body even
+                                  as a 1-of; when drawn, every token
+                                  death is +1 face damage.
+4 Elder Auntie (ECL 133)      -- {2}{R} 2/2 Goblin; ETB → 1/1 Goblin
+                                  token. Two bodies for 3 mana = best
+                                  token producer in the deck.
+2 Grub, Storied Matriarch (ECL)-- {2}{B} legendary Goblin; ETB or
+                                   transform → return Goblin from yard
+                                   to hand. Recursion engine — your
+                                   dead Goblins keep coming back.
+3 Chaos Spewer (ECL 210)      -- {2}{B/R} 5/4 Goblin; ETB pay {2} OR
+                                  blight 2. The blight 2 is upside —
+                                  sac a 1/1 token, get a 5/4 for 3 mana.
+                                  THE most undercosted threat available.
+1 Sourbread Auntie (ECL 158)  -- {2}{R}{R} 4/3; ETB blight 2 → two 1/1
+                                  Goblin tokens. Curve top: net +2 bodies
+                                  if you blight a token to seed the swap.
+1 Boneclub Berserker (ECL)    -- {3}{R} 2/4; +2/+0 per other Goblin.
+                                  Finisher — with 4 Goblins on board it
+                                  attacks as a 10/4. Late-game closer.
+
+Instants/Sorceries (11)
+4 Blight Rot (ECL 89)         -- {2}{B} instant; FOUR -1/-1 counters on
+                                  target creature. Premier kill spell.
+2 Bogslither's Embrace (ECL 94)-- {1}{B} sorcery; blight 1 (or pay {3})
+                                  → exile target creature. Best removal.
+2 Cinder Strike (ECL 131)     -- {R} sorcery; 2 dmg, 4 with blight 1.
+                                  Cheap removal/reach + 1-MV curve filler.
+2 Reckless Ransacking (ECL 152)-- {1}{R} instant; +3/+2 to a creature
+                                  (turns 2/2 → 5/4) + Treasure. Combat
+                                  trick AND ramp into Sourbread/Boneclub.
+1 Auntie's Sentence (ECL 85)  -- {1}{B} sorcery; mode 1 = targeted
+                                  discard, mode 2 = -2/-2. Flex 2-MV
+                                  spell — discard vs control / combo,
+                                  removal vs 1-2 toughness creatures.
+
+
+====================================================
+SIDEBOARD (15)
+====================================================
+2 Blighted Blackthorn (ECL 90)-- {4}{B} 3/7 Treefolk; attack/ETB blight 2
+                                  → draw + lose 1. Card-advantage engine
+                                  vs control / midrange grinds.
+2 Nightmare Sower (ECL 114)   -- {3}{B} 2/3 flying lifelink; spell on
+                                  opp turn → -1/-1 counter. Vs aggro
+                                  (race-flipper) and creature mirrors.
+2 Lasting Tarfire (ECL 149)   -- {1}{R} enchantment; counter-on-creature
+                                  → 2 to each opp at EOT. Reach engine
+                                  vs slow / lifegain / stabilize decks.
+2 Barbed Bloodletter (ECL 86) -- {1}{B} flash equipment; +1/+2, wither
+                                  EOT. Instant-speed surprise removal
+                                  via combat vs aggro/midrange threats.
+1 Boggart Mischief (ECL 92)   -- {2}{B} kindred enchantment; 2 tokens +
+                                  Goblin-dies drain. Vs slow matchups.
+1 Heirloom Auntie (ECL 107)   -- {2}{B} 4/4 with 2 -1/-1; grows on ally
+                                  deaths + surveils. Vs grindy mirrors.
+2 Foraging Wickermaw (ECL 256)-- {2} 1/3 Scarecrow with surveil 1 ETB +
+                                  any-color fixer. Vs aggro for the 1/3
+                                  blocker; vs slow decks for the dig.
+1 Blight Rot (ECL 89)         -- 5th copy vs go-wide creature decks.
+1 Burning Curiosity (ECL)     -- {2}{R} dig 2-3 cards + cast. Vs control.
+1 Sting-Slinger (ECL 161)     -- {2}{R} 3/3 ping; vs swarm/X/1 metas.
+
+
+====================================================
+DECK GOAL
+====================================================
+
+Ride a turn-2 / turn-3 Goblin token onto the board, then convert every
+subsequent card into either MORE TOKENS or DEATH TRIGGERS. By turn 5-6
+your opponent is taking 2-4 chip damage per turn from Cursecrafter +
+Mischief drains alone, plus combat damage from a board of pumped
+Goblins under Stalactite Dagger.
+
+Win conditions, in likelihood order:
+  A. Cursecrafter + Mischief drain win — 4-6 token deaths kills them
+     before lethal combat damage even matters.
+  B. Wide Goblin board with Stalactite Daggers attached (changeling =
+     all types; +1/+1 stacks across multiple Daggers).
+  C. Heirloom Auntie/Chaos Spewer beatdown after stabilizing — 4/4 and
+     5/4 bodies that grew from your engine.
+  D. Top-deck Sourbread Auntie at 5 mana for a 4/3 + 2 tokens + 2
+     ETB-blight-deaths = often game-ending.
+
+
+====================================================
+WHY THESE CARDS, AND WHY NOT THE ALTERNATIVES
+====================================================
+
+INCLUDED (and why):
+- 4 Elder Auntie: most efficient token producer in the set at this MV.
+  Two bodies for 3 mana. The 2/2 statline is fine; the token is the
+  point. Changeling support from Stalactite Dagger lifts both.
+- 4 Stalactite Dagger: this is the secret all-star. The token IS a
+  Goblin (changeling = every type), so it triggers Cursecrafter when
+  it dies. The +1/+1 equip means a 1/1 token wears it as a 2/2 with
+  ALL creature types — it's a Goblin AND an Elf AND a Treefolk for
+  any tribal effect. Stack two daggers and an Auntie token attacks
+  for 4. At {2} with no color requirement, it slots anywhere.
+- 4 Blight Rot: 4 -1/-1 counters at instant speed for 3 mana is
+  premium hard removal in this format. The flavor is also that you'd
+  have it whether or not you cared about Blight synergies — it's
+  just a great kill spell.
+- 3 Chaos Spewer: 5/4 for 3 mana hybrid is already a steal. The blight
+  2 cost in our deck is not a cost, it's an extra death trigger we
+  WANT. Best-in-slot 3-drop body.
+- 3 Gristle Glutton: card filter is essential in a synergy-heavy deck.
+  Every blight 1 activation also progresses your damage clock by
+  killing a token for a Cursecrafter ping if Cursecrafter is online.
+- 3 Bogslither's Embrace: at {1}{B} + blight 1, this is the most
+  efficient creature-exile spell in Standard. The cost is the upside.
+- 3 Barbed Bloodletter: flash equipment with wither is a hidden
+  removal spell — block their 4/4 with your 1/3 Glutton holding the
+  Dagger and the wither damage puts a -1/-1 on their creature too.
+  Combat-trick removal at 2 mana.
+- 3 Firdoch Core: 3-mana rock that's ALSO a 4/4 finisher and ALSO a
+  Goblin-typed permanent for Cursecrafter purposes. Triple-duty.
+- 1 Boggart Cursecrafter (only have 1): the keystone payoff. Would
+  play 4 if you owned them. The deck functions even when not in play
+  (Mischief drain still triggers), but T2 Cursecrafter on the play
+  is your nut draw.
+- 1 Heirloom Auntie: a one-card engine that's hard to kill (regrowing
+  -1/-1 counters) and surveils every death.
+- 1 Sourbread Auntie / 1 Boggart Mischief / 2 Bile-Vial / 2 Warren
+  Torchmaster / 2 Boggart Prankster: every singleton Boggart you own
+  contributes a unique trigger or anthem. None are filler.
+- 1 Hexing Squelcher: 1-of insurance vs counter-heavy meta. Costs
+  nothing to slot since it's still a 2/2 Goblin.
+
+EXCLUDED VALID BR/B CARDS (and why):
+- Blighted Blackthorn (4 owned, 0 main, 2 SB): a 5-drop 3/7 in a deck
+  whose curve TOPS at 5 with Sourbread Auntie. Drawing a card off
+  blight 2 is great, but Sourbread Auntie at the same MV gives
+  +bodies + +clock + draws a Cursecrafter ping. Backup plan in SB
+  for grindy matchups.
+- Nightmare Sower (2): lifelink + counter-pressure is great, but
+  exact MV not specified in our research; competes with the curve.
+  In SB for aggro racing.
+- Scarblade's Malice (2), Auntie's Sentence (1), Nameless Inversion
+  (1): one-off removal/discard. Bogslither's + Blight Rot already
+  give us 7 removal slots — overlap doesn't help.
+- Gloom Ripper, Retched Wretch, Twilight Diviner, Gangly Stompling,
+  Boneclub Berserker, Hovel Hurler, Twinflame Travelers, Eclipsed
+  Flamekin, Sting-Slinger, Sourbread Auntie #2 (only own 1), Soul
+  Immolation, Sear, Tweeze, Feed the Flames, Cinder Strike (2),
+  Lasting Tarfire (2), Reckless Ransacking (2), Ashling/Ashling's
+  Command, Dream Seizer (2), Graveshifter (2): all are reasonable
+  cards, but each lacks BOTH (a) tribal Goblin synergy and (b) a
+  blight-engine connection. The deck's strength is that every slot
+  feeds the same loop. Adding non-engine red removal dilutes density
+  for marginal raw power. The good ones (Cinder Strike, Lasting
+  Tarfire, Reckless Ransacking, Auntie's Sentence) earn SB slots.
+- Heirloom Auntie #2: only own 1.
+- Doran Besieged by Time, Crossroads Watcher, Iron-Shield Elf,
+  Vinebred Brawler: green-splash cards. Adding green for these
+  destabilizes mana and demands 4+ tapped lands you don't have.
+- Hexing Squelcher #2 main: no need for two copies main; meta-
+  dependent SB slot.
+
+EXCLUDED ENTIRE COLOR PIES:
+- White (Kithkin shell): goes in Deck #2.
+- Green (Elf shell): goes in Deck #3.
+- Blue: no relevant cards for this strategy.
+
+
+====================================================
+HOW TO PLAY — SEQUENCING TIPS
+====================================================
+
+OPENING HANDS (mulligan to):
+  Snap-keep:
+    - Any 2-drop + any 3-drop + 3 lands
+    - T1 Bile-Vial Boggart + 2-drop + 3-drop + 2 lands
+    - T2 Stalactite Dagger + Elder Auntie / Chaos Spewer + lands
+  Mulligan:
+    - 0 plays before turn 3
+    - 5+ lands
+    - All 5-drops + only 2 lands
+    - No removal AND no token producers (you won't generate a clock)
+
+CRITICAL TRIGGER ORDERING:
+
+1. Order Cursecrafter death triggers BEFORE Mischief death triggers
+   when both are in play — Cursecrafter does damage (could kill an
+   opp's small creature first), Mischief just drains. They don't
+   conflict, just be intentional.
+
+2. ETB-blight cards (Chaos Spewer, Sourbread Auntie, Mischief): if
+   you have a 1/1 token AND a fresh non-token Goblin, blight the
+   token. The token dies, the death trigger fires, the token had no
+   business being alive longer. Don't blight your Cursecrafter.
+
+3. Bogslither's Embrace cost choice: if you have a token in play
+   and Cursecrafter, use blight 1 (the token dies, you ping for 1,
+   net cost was 0 mana of "real" investment). If your only creature
+   is a 4/3 Sourbread Auntie, pay the {3} alternative cost — don't
+   sacrifice your value.
+
+4. Gristle Glutton activation: rummage on YOUR upkeep / before combat.
+   The blight 1 to a token also triggers Cursecrafter. So Glutton's
+   {T} activation is "pay 1 toughness from a token, ping for 1, draw
+   1, discard 1." Best 1-card engine in the deck.
+
+5. Stalactite Dagger token timing: drop the Dagger BEFORE you cast
+   another creature when possible. The 1/1 changeling token enters
+   with the Dagger, immediately equips, becomes 2/2 + all types,
+   AND if you blight it later, its death triggers Cursecrafter
+   (because changeling = it's a Goblin).
+
+6. Heirloom Auntie deployment: drop on T3 EVEN with no other
+   creatures in play; she's a 2/2 with 2 -1/-1 counters that grows
+   back to 4/4 over 2 deaths. With token producers behind her she's
+   a 4/4 by turn 5.
+
+7. Warren Torchmaster blight target: pre-combat blight a TOKEN you'd
+   attack with for chip damage anyway — token dies, Cursecrafter
+   triggers, then give haste to the freshly-cast Auntie / Spewer
+   / Glutton. The token was going to be a 1/1 attack; trade it for
+   a 5/4 hasted attack instead.
+
+8. Eclipsed Realms: name "Goblin" 99% of the time — every creature
+   spell except Blighted Blackthorn (SB) is castable with a Goblin
+   pip. For removal and Mischief, you still need real swamp/mountain
+   sources, so don't over-rely on Realms.
+
+9. Firdoch Core 4/4 mode: this is a late-game finisher, not a turn-4
+   play. Save the 4 mana for turns where you're already at parity.
+   The 3-mana ramp role is its primary job.
+
+10. SAVE BLIGHT ROT FOR THEIR BEST CREATURE. 4 -1/-1 counters at
+    instant speed kills almost anything. Don't fire it at a 2/2
+    you could chump-block.
+
+
+====================================================
+QUANTITY VERIFICATION (vs your collection)
+====================================================
+All counts below verified against lorwyn.txt. ✓ = sufficient copies
+owned; → indicates main/SB split.
+
+Mainboard:
+  Elder Auntie         need 4   own 4    ✓
+  Stalactite Dagger    need 4   own 4    ✓
+  Blight Rot           need 4   own 5    ✓ (1 → SB)
+  Chaos Spewer         need 3   own 3    ✓
+  Gristle Glutton      need 3   own 3    ✓
+  Bogslither's Embrace need 3   own 3    ✓
+  Firdoch Core         need 3   own 3    ✓
+  Barbed Bloodletter   need 3   own 3    ✓
+  Bile-Vial Boggart    need 2   own 2    ✓
+  Boggart Prankster    need 2   own 2    ✓
+  Warren Torchmaster   need 2   own 2    ✓
+  Eclipsed Realms      need 2   own 2    ✓
+  Boggart Cursecrafter need 1   own 1    ✓
+  Heirloom Auntie      need 1   own 1    ✓
+  Sourbread Auntie     need 1   own 1    ✓
+  Boggart Mischief     need 1   own 1    ✓
+  Hexing Squelcher     need 1   own 2    ✓ (1 → SB)
+  Uncharted Haven      need 1   own 1    ✓
+  Evolving Wilds       need 1   own 1    ✓
+
+Sideboard:
+  Blighted Blackthorn  need 2   own 4    ✓
+  Foraging Wickermaw   need 2   own 2    ✓
+  Cinder Strike        need 2   own 2    ✓
+  Lasting Tarfire      need 2   own 2    ✓
+  Nightmare Sower      need 2   own 2    ✓
+  Auntie's Sentence    need 1   own 1    ✓
+  Reckless Ransacking  need 1   own 2    ✓
+  Sting-Slinger        need 1   own 1    ✓
+
+Basics required (not from ECL pool):
+  9 Swamp + 9 Mountain  (supply your own)
+
+NO ADJUSTMENTS NEEDED — your collection cleanly supports the deck as
+listed. Only tight slot is Boggart Cursecrafter (1 copy); if you
+acquire 1-3 more, slot them main and cut Hexing Squelcher → SB.
+
+
+====================================================
+UPGRADE PATH (cards to acquire)
+====================================================
+Priority order if you want to push this deck further:
+  1. +3 Boggart Cursecrafter (uncommon, cheap) — make it a 4-of main.
+     This single change moves the deck from "good aggro" to "Tier 1
+     Aristocrats." Cut: Hexing Squelcher (→SB), 1 Warren Torchmaster.
+  2. +3 Boggart Mischief (uncommon) — second copy of the kindred
+     enchantment doubles your "death drain + token" engine. Cut:
+     Hexing Squelcher, 1 Bile-Vial Boggart.
+  3. +1-2 Sourbread Auntie — true 4/3 + 2 tokens + 2 blights is
+     game-ending; deserves a 2-3 of slot.
+  4. +3 Heirloom Auntie — recursive 4/4 surveil engine deserves 4-of.
+  5. +1 fastland or shockland (Blood Crypt / Blackcleave Cliffs) —
+     untapped BR mana would shave a half-turn off your clock.

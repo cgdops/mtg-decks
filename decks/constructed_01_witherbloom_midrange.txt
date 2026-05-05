@@ -1,0 +1,302 @@
+CONSTRUCTED #1 — Witherbloom Pests/Midrange (B/G)  [v3.1]
+==========================================================
+Aggressive lifegain-midrange built around three interlocking engines:
+  1. Bogwater Lumaret (every creature ETB → 1 life)
+  2. Pest Mascot / Old-Growth Educator / Efflorescence (lifegain payoffs)
+  3. Teacher's Pest (recursive menace pressure that ALSO triggers lifegain)
+
+Identity: out-tempo aggro, out-grind midrange, out-clock control. The deck
+plays 24 creatures and 24 lands but Noxious Newt taps for {G}, so functional
+mana count is 26-28 — you curve out reliably.
+
+
+====================
+MAINBOARD (60)
+====================
+
+Lands (24)
+4 Titan's Grave (SOS)         -- BG land + surveil sink for late game
+1 Deathcap Glade (SOS)        -- BG fast land
+2 Terramorphic Expanse (SOS)
+9 Forest
+8 Swamp
+
+Creatures (24)
+4 Burrog Banemaker (SOS)      -- 1B 1/1 deathtouch; {1}{B}: +1/+1 EOT
+4 Bogwater Lumaret (SOS)      -- 2/2 BG; gain 1 on every creature ETB
+4 Noxious Newt (SOS)          -- 1G 1/2 deathtouch; {T}: add {G} (=ramp)
+3 Teacher's Pest (SOS)        -- 1/1 BG menace, +1 life on attack, BG recur
+3 Pest Mascot (SOS)           -- 1BG 2/3 trample; +1/+1 per lifegain
+2 Adventurous Eater (SOS)     -- 2B 3/2 enters prepared = free Have a Bite
+2 Old-Growth Educator (SOS)   -- 2BG 4/4 vig/reach; Infusion = 6/6
+1 Hungry Graffalon (SOS)      -- 3G 3/4 reach + Increment (grows late)
+1 Blech, Loafing Pest (SOS)   -- 1BG 3/4 legendary; +1/+1 to each Pest etc.
+
+Spells (12)
+4 Last Gasp (SOS)             -- 1B -3/-3, premier early removal
+4 Grapple with Death (SOS)    -- 1BG kill artifact/creature + 1 life
+2 Cost of Brilliance (SOS)    -- 2B target self: +2 cards / -2 life / +1+1
+2 Efflorescence (SOS)         -- 2G +2/+2; Infusion = trample + indestructible
+
+
+====================
+SIDEBOARD (15)
+====================
+2 Leech Collector (SOS)       -- 1B 2/2; lifegain → free Bloodletting (-2 each opp)
+2 Glorious Decay (SOS)        -- modal: artifact / 4-dmg flyer / GY exile + draw
+2 Mindful Biomancer (SOS)     -- 1G 2/2 ETB life; vs aggro
+2 Bitter Triumph (SOA)        -- 1B kill any creature/PW
+1 Feed the Swarm (SOA)        -- 1B kill creature OR enchantment
+2 Send in the Pest (SOS)      -- 1B opp discards + lifelinky Pest token
+1 Witherbloom Charm (SOS)     -- swiss-army flex
+1 Knockout Maneuver (SOA)     -- 2G +1/+1 then fight (grows your creature)
+1 Cauldron of Essence (SOS)   -- 1BG drain on death + reanimate engine
+1 Pull from the Grave (SOS)   -- 2B return 2 creatures + 2 life
+
+
+====================
+STRATEGY OVERVIEW
+====================
+Win conditions, in order of likelihood:
+  A. Wide aggressive board with Blech anthem, ~T6-7 lethal swing
+  B. Voltron Pest Mascot (5-8/+5-8 with trample, often unblockable)
+  C. Old-Growth Educator at 6/6 vig/reach grinding through removal
+  D. Teacher's Pest recursive menace chip damage + Lumaret lifegain attrition
+  E. Top-deck Cost of Brilliance for late-game card advantage
+
+Mana budget: deck plays like a 2-color aggro-midrange. With 4 Newts each
+turn-2 Newt is functionally a third-color mana rock — the deck curves to
+4-drops on turn 3 routinely.
+
+
+====================
+KEY SYNERGIES & GAME-WINNING LINES
+====================
+
+1. LUMARET + PEST MASCOT (the core loop)
+   - Every creature you cast triggers Lumaret → 1 life → Pest Mascot grows.
+   - 2 Lumarets out = +2/+2 to Pest Mascot per creature. Stacks aggressively.
+   - Mascot starts at 2/3, often 5/+6 by turn 5, with trample.
+
+2. LUMARET + OLD-GROWTH EDUCATOR (Infusion blowout)
+   - Cast Educator T4. Lumaret trigger and Educator's Infusion ETB trigger
+     stack simultaneously. Order Lumaret to resolve FIRST (gain 1 life),
+     THEN Educator's Infusion (now sees lifegain) → +2 counters → 6/6
+     vig/reach for 4 mana. Almost always lethal-to-trade with their threats.
+
+3. LUMARET + EFFLORESCENCE (combat trick = combat-winner)
+   - Cast any creature on your turn first (ensures life gained this turn).
+   - Then in combat cast Efflorescence: +2/+2 + trample + indestructible.
+   - Equivalent of a hard removal blank + 2 damage push, all on one card.
+
+4. ADVENTUROUS EATER UNPACK (3-mana value bomb)
+   - Cast Eater for 2B → 3/2 body enters prepared.
+   - Cast its prepared Have a Bite for {B}: +1/+1 counter + 1 life.
+   - Target Pest Mascot or Old-Growth Educator with the counter.
+   - Lumaret triggers separately on Eater's ETB.
+   - For 2B + B = 3B total mana over the turn: 3/2 body, +1/+1 on a Pest,
+     +2 life, and TWO Pest Mascot triggers (one from Lumaret-Eater ETB,
+     one from Have a Bite's life). Devastating swing turn.
+
+5. TEACHER'S PEST RECURSION
+   - 2B body with menace. Dies → next turn reanimate for {B}{G}, tapped.
+   - Each return triggers Lumaret → Pest Mascot grows.
+   - Each subsequent attack triggers lifegain → Pest Mascot grows AGAIN.
+   - Hard for opponents to "deal with" because you can keep returning it.
+
+6. COST OF BRILLIANCE SELF-TARGETING (the ultimate filter)
+   - Cast 2B targeting yourself: draw 2 cards.
+   - Lose 2 life (immediately recovered next turn from Lumaret triggers).
+   - Optional +1/+1 counter on Pest Mascot or Old-Growth Educator.
+   - Best 2-mana refuel spell in the format. Never target your opponent.
+
+7. BLECH ANTHEM TURN
+   - 1BG legendary 3/4 + "every lifegain → +1/+1 to each Pest/Bat/Insect/
+     Snake/Spider you control."
+   - Pests in this deck: Teacher's Pest (Skeleton Pest), Pest Mascot (Pest
+     Ape), Blech itself (Pest), and any Pest tokens from Send in the Pest.
+   - With Lumaret online, EVERY creature you cast pumps every Pest. T5
+     Blech + a creature = +2/+2 to your whole Pest board.
+
+8. NOXIOUS NEWT AS BG-FIXED RAMP
+   - T2 Newt = T3 land + Newt = 4 mana (cast a 4-drop early).
+   - Newt also chump-blocks-and-kills any attacker via deathtouch.
+   - With 4 Newts the deck functions as if it has 28 mana sources from 24
+     lands. You play a flatter curve than your sheet shows.
+
+9. BURROG BANEMAKER AS REMOVAL-IN-DISGUISE
+   - 1/1 deathtouch trades up with their best creature.
+   - Spend extra mana on its activated ability (1B for +1/+1) to make a
+     2/2 deathtouch that trades AND lives if blocked badly.
+   - Even if killed by removal, you've forced a 2-for-1 in your favor.
+
+10. DOUBLE LUMARET = EXPONENTIAL GROWTH
+    - With 2 Lumarets out, each creature ETB triggers BOTH Lumarets.
+    - Pest Mascot gets +2/+2 per creature cast. Blech adds +1/+1 to ALL
+      Pests per lifegain — so 2 Lumarets means +2/+2 to every Pest per
+      creature cast. Games end fast at this point.
+
+
+====================
+MULLIGAN GUIDE
+====================
+Snap-keep:
+  - 3 lands + Bogwater Lumaret + any 1-2 other creature
+  - 2 lands + Burrog Banemaker + Lumaret + Newt
+  - Any hand with Lumaret AND a 3-drop payoff (Pest Mascot/Eater)
+
+Keep on the play:
+  - 2-3 lands + at least one 2-drop creature
+  - Newt counts as a "land" (taps for G) when evaluating hand strength
+
+Mulligan:
+  - Zero creatures
+  - 5+ lands
+  - All 4-drops (no Newt) and only 2 lands
+  - Two Bleches (legendary collision; bottom one)
+
+
+====================
+SIDEBOARD GUIDE
+====================
+
+vs AGGRO (Burn, R/W tokens, mono-R):
+  IN:  +2 Mindful Biomancer (early body + life)
+       +2 Glorious Decay (kills flyers / artifacts)
+       +1 Witherbloom Charm (5 life mode is a turn of breathing room)
+  OUT: -2 Cost of Brilliance (-2 life mode is bad here)
+       -1 Adventurous Eater (3/2 trades poorly into burn)
+       -1 Hungry Graffalon (too slow)
+       -1 Blech, Loafing Pest (legend, dies to burn)
+
+vs CONTROL (U/B counters, removal-heavy):
+  IN:  +2 Leech Collector (free Bloodletting per turn drains 2 face)
+       +1 Send in the Pest (discard + body, 2-for-1)
+       +1 Pull from the Grave (insurance vs sweepers)
+       +1 Cauldron of Essence (sweepers turn into reanimate fuel)
+  OUT: -2 Last Gasp (no targets often)
+       -2 Old-Growth Educator (counter-bait)
+       -1 Hungry Graffalon (counter-bait)
+
+vs MIDRANGE / mirror:
+  IN:  +2 Bitter Triumph (planeswalker / large creature kill)
+       +1 Knockout Maneuver (grows your creature + kill theirs)
+       +1 Pull from the Grave (grindy edge)
+  OUT: -2 Last Gasp (-3/-3 misses their bigger threats)
+       -1 Burrog Banemaker (1/1 trades poorly)
+       -1 Adventurous Eater (3/2 dies to commons)
+
+vs COMBO / ramp:
+  IN:  +2 Bitter Triumph (kill key combo piece)
+       +1 Feed the Swarm (kills enchantment combos)
+       +2 Send in the Pest (discard their combo card)
+  OUT: -3 Efflorescence + Cost of Brilliance (no time for value)
+       -2 Hungry Graffalon / Blech (too slow)
+
+
+====================
+SEQUENCING TIPS (PRO PLAYS)
+====================
+
+- ORDER OF ETB: Always resolve Lumaret BEFORE the new creature's ETB. If
+  you cast Old-Growth Educator with no prior life gained, ordering Lumaret
+  first means Educator's Infusion sees that life and adds counters. Same
+  for any other Infusion creature you draw into the deck.
+
+- DON'T OVER-CAST: If you have Lumaret + Pest Mascot in play and 2 cards
+  in hand, sometimes you cast ONE creature instead of both — you want
+  Pest Mascot to grow over multiple turns rather than burst.
+
+- HOLD EFFLORESCENCE: Don't precast it. Leave 2 lands open, attack with
+  Pest Mascot, and pump in damage step. Trample + indestructible means
+  no clean 2-for-1 for the opponent.
+
+- COST OF BRILLIANCE TIMING: Cast it on your main phase BEFORE attacking.
+  Putting the counter on Pest Mascot before combat means another point
+  of trample damage. Drawing 2 also gives more sequencing options.
+
+- BANEMAKER ACTIVATION: The {1}{B} pump is a sneak surprise. Block their
+  3/3 with your 1/1, pump to 2/2 deathtouch — the 3/3 dies and your
+  Banemaker survives at 0/1 (deathtouch killed first, but you took 1 dmg).
+
+- TEACHER'S PEST RECUR TIMING: Recur during your second main phase, so
+  it's tapped and unable to attack. Next turn it untaps and attacks for
+  more lifegain triggers. Don't wast e the recur the turn it would die.
+
+- DO NOT PLAY BLECH FIRST: Blech is the legendary 4-drop. Hold it until
+  you have 2-3 Pests on board so the +1/+1 anthem is meaningful.
+
+- SAVE 1 CARD IN HAND: Against control, always keep at least one creature
+  in hand to recover from a sweeper. Cauldron of Essence (SB) helps too.
+
+
+====================
+WHAT CHANGED FROM v2
+====================
++ 2 Adventurous Eater: 3/2 with a free +1/+1 counter + 1 life via prepared
+  Have a Bite. Easily the best 3-mana value play, fits BG perfectly.
++ 2 Cost of Brilliance: self-targeting draw 2 + counter is the deck's best
+  refuel. Replaces the now-cut Oracle's Restoration.
++ 1 Knockout Maneuver: moved to SB (more 2G removal vs midrange).
+- 1 Hungry Graffalon (2 → 1): less reach needed; more 4-drops in hand
+  thanks to Educator at 4/4 base.
+- Oracle's Restoration: cut. Cost of Brilliance is strictly higher impact.
+SB rebuild: Leech Collector promoted (drain engine vs control), Cauldron
+  of Essence demoted to 1 (situational vs grind).
+
+v3.1 note: corrected Teacher's Pest from 4 → 3 (collection only has 3
+copies). The freed slot went back into Pest Mascot (now 3), restoring
+the lifegain-payoff density so the curve still hits Pest payoffs reliably
+on T3. No SB changes; no synergy or play-pattern changes — Pest Mascot
+and Teacher's Pest both occupy the 3-drop and 2-drop slots respectively
+and both feed the same engines.
+
+
+====================
+NOTABLE CARDS LEFT OUT (and why)
+====================
+- Comforting Counsel (1G enchantment, +3/+3 anthem at 5 lifegain triggers):
+  GAME-WINNING but you only have 1 copy. As a 1-of it's too slow to find;
+  as a 2+ of it would shine. If you trade for more, slot 2-3 main and cut
+  Cost of Brilliance.
+
+- Cauldron of Essence (drain on death + reanimate): you have 2 in pool but
+  the deck's already fast. Sideboard for grindy mirrors.
+
+- Cheerful Osteomancer (3B 4/2 + free Raise Dead): you have 8 (!), but
+  it's a 4-mana 4/2 — the deck's existing 4-drops (Educator, Graffalon,
+  Blech) hit harder. SB if you face heavy sweepers and need a reanimate
+  loop with Pull from the Grave.
+
+- Sneering Shadewriter (4B 3/3 flying + 2-drain): solid card but 4 mana
+  for 3/3 flier doesn't beat Old-Growth Educator's 6/6 vig/reach.
+
+- Ral Zarek, Guest Lecturer (1BB planeswalker): you have 1 mythic copy.
+  Slow for the curve, but if the meta turns grindy, slot 1-of in main for
+  a control-grinding finisher. -2 ability reanimates ≤3 MV: hits Lumaret,
+  Newt, Banemaker, Teacher's Pest, Pest Mascot, etc.
+
+- Pox Plague (BBBBB sorcery, halve everything): a "concede card" that you
+  can lock people out with. Zero copies in your maindeck plan, 1 SB option
+  vs ramp/combo where the asymmetry matters.
+
+- Vastlands Scavenger (1GG 4/4 deathtouch + free Bind to Life mill 7
+  creature into play): explosive but only 2 in pool and competes with
+  Educator at 4 mana. SB option vs control where the prepared Bind to
+  Life can dig out a finisher.
+
+- Witherbloom Charm: Mode 2 (5 life) is irrelevant most games; mode 3
+  (kill MV ≤2) is too narrow; mode 1 (sac for 2 cards) is the best, but
+  Cost of Brilliance is just better at the same cost. SB only.
+
+
+====================
+UPGRADE PATH (cards to acquire/trade for)
+====================
+Priority order if you want to push this deck further:
+  1. 2+ more Comforting Counsel — turns lifegain into a board-wide anthem
+  2. 2+ more Adventurous Eater — main-deck 3-drop value
+  3. 2+ more Cost of Brilliance — best refuel; bump main from 2 to 3-4
+  4. 1-2 more Old-Growth Educator — make it a 4-of
+  5. 1+ Knockout Maneuver — second copy as flex 2G removal
+  6. 1+ more Pest Mascot for full 4-of split

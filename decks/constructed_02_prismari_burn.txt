@@ -1,0 +1,54 @@
+CONSTRUCTED #2 — Prismari Spellslinger / Burn-Control (U/R)
+============================================================
+Why this is your second-best build:
+- Massive instant/sorcery density: 4 Abrade, 4 Prismari Charm, 4 Unsubtle
+  Mockery, 4 Run Behind, 4 Ancestral Anger — every cast triggers Opus.
+- Textbook Tabulator is a 2-mana 2/2 with Surveil 2 ETB AND Increment, so
+  it's a draw-smoother + finisher in one body.
+- Spectacular Skywhale + Visionary's Dance are your "5+ mana" Opus
+  haymakers; your removal is so cheap you can chain into them on T6.
+
+Mainboard (60)
+--------------
+Lands (24)
+3 Spectacle Summit (SOS)
+1 Great Hall of the Biblioplex (SOS)  -- any color for IS/SC
+2 Terramorphic Expanse (SOS)
+9 Mountain
+9 Island
+
+Creatures (16)
+4 Textbook Tabulator (SOS)       -- 2-mana surveil-2 ETB, grows
+3 Stadium Tidalmage (SOS)        -- ETB+attack loot
+3 Elemental Mascot (SOS)         -- Opus cast-from-exile
+2 Deluge Virtuoso (SOS)          -- ETB stun + Opus
+2 Exhibition Tidecaller (SOS)    -- mill 3 / mill 10 on big spells
+1 Spectacular Skywhale (SOS)     -- haymaker
+1 Tackle Artist (SOS)            -- Opus +1/+1 stacker
+
+Spells (20)
+4 Abrade (SOA)
+4 Prismari Charm (SOS)
+4 Unsubtle Mockery (SOS)         -- 4 dmg + surveil 1
+4 Run Behind (SOS)               -- 2-mana attacker bounce, 1 if attacking
+2 Vibrant Outburst (SOS)         -- 3 dmg face/creature + tap
+2 Visionary's Dance (SOS)        -- 5+ mana Opus enabler, two 3/3 flyers
+
+Sideboard (15)
+3 Ancestral Anger (SOS)          -- vs aggro / extra Opus triggers
+2 Heated Argument (SOS)          -- vs midrange
+2 Disdainful Stroke (SOA)        -- vs ramp / control
+2 Burst Lightning (SOA)          -- vs aggro; kicker = 5 mana = Opus
+1 Flusterstorm (SOA)             -- vs control
+1 Brain Freeze (SOA)             -- vs combo / mill plan
+1 Stress Dream (SOS)             -- vs midrange (5 dmg + filter)
+2 Rapturous Moment (SOS)         -- grindy matchups (draw 3 + ritual)
+1 Mathemagics (SOS)              -- lategame 2^X draw
+
+Notes
+-----
+- Sequence: T2 Tabulator (Surveil 2), T3 Charm or Stadium Tidalmage,
+  T4-5 Abrade/Mockery while landing Mascot/Tidecaller, T6 Skywhale or
+  Visionary's Dance with Opus stacking off your previous spell.
+- Hydro-Channeler isn't here because Tabulator + 24 lands fix the curve;
+  bring it in if you want more 5-mana spell ramp.

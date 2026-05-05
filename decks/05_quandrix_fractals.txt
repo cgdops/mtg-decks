@@ -1,0 +1,39 @@
+QUANDRIX (G/U) — Fractals, Counters & Increment
+================================================
+Plan: X-cost spells (Pterafractyl, Wild Hypothesis, Fractalize, Mathemagics)
+make Fractals and trigger Increment. Growth Curve doubles counters. Embrace
+the Paradox is your top-end card-draw payoff. Geometer's Arthropod and
+Paradox Surveyor turn every X spell into card selection.
+
+Lands (17)
+5 Paradox Gardens (SOS)          -- GU surveil land
+1 Dreamroot Cascade (SOS)        -- GU fast land
+1 Terramorphic Expanse
+5 Forest
+5 Island
+
+Creatures (15)
+5 Fractal Mascot (SOS)           -- 6/6 trample, ETB tap+stun
+4 Pterafractyl (SOS)             -- X flying with X counters + 2 life
+3 Paradox Surveyor (SOS)         -- reach, ETB tutors X-spell or land
+1 Geometer's Arthropod (SOS)     -- card selection on every X spell
+1 Fractal Tender (SOS)           -- ward 2; spawns Fractals on counters
+1 Cuboid Colony (SOS)            -- flash flying trample (1 of 2 you have)
+
+Spells (8)
+3 Quandrix Charm (SOS)           -- counter / kill enchant / 5/5
+3 Wild Hypothesis (SOS)          -- X Fractal + surveil 2
+2 Embrace the Paradox (SOS)      -- 5-mana draw 3 + land
+
+Flex / alternatives:
+- Growth Curve (3 you own): +1 counter, then double — devastating with Increment
+- Mind into Matter (2): X cards + cheat in a permanent
+- Mathemagics: 2^X cards is the lategame win
+- Additive Evolution (3 you own): Fractal token + steady counters; great
+- Ambitious Augmenter (G): 1-drop turtle that grows; cheap Increment body
+- Topiary Lecturer: G mana scaler from its own power
+- Aberrant Manawurm: trample, +X power per spell
+- Shared Roots: ramp Lesson
+- Royal Treatment: hexproof + Role for Increment value
+- Mage Tower Referee: 2-mana that grows on every multicolor cast
+- Tester of the Tangential: cheap Increment, moves counters

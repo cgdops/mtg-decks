@@ -1,0 +1,41 @@
+LOREHOLD (R/W) — Spirits & Graveyard Departures
+================================================
+Plan: Spirit Mascot grows whenever a card leaves your graveyard; Garrison
+Excavator makes 2/2 Spirits on the same trigger. Pursue the Past, Wilt in the
+Heat, Antiquities on the Loose, and Practiced Scrollsmith all flashback or
+exile from the bin. Lorehold the Historian gives every IS/SC in hand miracle.
+
+Lands (17)
+2 Fields of Strife (SOS)         -- RW surveil land
+1 Terramorphic Expanse
+7 Plains
+7 Mountain
+
+Creatures (14)
+5 Spirit Mascot (SOS)            -- counters per GY-leave
+1 Garrison Excavator (SOS)       -- menace, makes Spirits on GY-leave
+1 Aziza, Mage Tower Captain (SOS) -- copy your IS/SC by tapping 3
+1 Practiced Scrollsmith (SOS)    -- exile non-creature card, cast it
+1 Startled Relic Sloth (SOS)     -- trample/lifelink + exile from GY
+1 Ascendant Dustspeaker (SOS)    -- flyer + GY exile every combat
+2 Stone Docent (SOS)             -- exile self for 2 life + surveil
+1 Charging Strifeknight (SOS)    -- Spirit, haste, loot
+1 Lorehold, the Historian (SOS)  -- mythic: miracle every IS/SC
+
+Spells (9)
+3 Wilt in the Heat (SOS)         -- 5 dmg, exiles; cheaper after GY-leave
+2 Pursue the Past (SOS)          -- gain 2 + loot; flashback for Spirit triggers
+2 Lorehold Charm (SOS)           -- artifact sac / reanimate / +1/+1 anthem
+1 Antiquities on the Loose (SOS) -- 2 Spirit tokens; flashback = even better
+1 Suspend Aggression (SOS)       -- exile any nonland + impulse top card
+
+Flex / alternatives:
+- Practiced Scrollsmith second copy: hard to fit but very strong
+- Group Project: 2/2 Spirit + flashback
+- Daydream: blink for triggers
+- Heated Argument (R): 6 dmg + 2 to face if you exile from GY
+- Tome Blast / Duel Tactics: cheap flashback enablers
+- Living History: strong with Spirit Mascot
+- Soaring Stoneglider: 2/2 flying vig that exiles 2 GY cards
+- Empty the Warrens: storm with all the cheap spells
+- Strixhaven Skycoach: ramp + 3/3 vehicle

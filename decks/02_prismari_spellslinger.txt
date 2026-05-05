@@ -1,0 +1,38 @@
+PRISMARI (U/R) — Opus Spellslinger
+==================================
+Plan: Cheap removal + cantrips fuel Opus creatures. Hit 5+ mana spells
+(Visionary's Dance, Mathemagics, Rapturous Moment, kicked Burst Lightning)
+to flip Opus into double-bonus mode. Tablet of Discovery and Hydro-Channeler
+make the 5-mana spells castable a turn early.
+
+Lands (17)
+3 Spectacle Summit (SOS)         -- UR surveil land
+1 Great Hall of the Biblioplex   -- any color for instants/sorceries
+1 Terramorphic Expanse
+6 Mountain
+6 Island
+
+Creatures (12)
+3 Elemental Mascot (SOS)         -- flying/vig + Opus exile-castable card
+3 Stadium Tidalmage (SOS)        -- ETB + attack draw-discard, fuels GY
+2 Deluge Virtuoso (SOS)          -- ETB stun + Opus
+2 Exhibition Tidecaller (SOS)    -- 1U mill engine; mill 10 on big spells
+1 Spectacular Skywhale (SOS)     -- Opus haymaker
+1 Tackle Artist (SOS)            -- Opus +1/+1 (or +2/+2) per spell
+
+Spells (11)
+4 Abrade (SOA)                   -- creature/artifact removal
+4 Prismari Charm (SOS)           -- surveil-draw / 1 dmg / bounce
+2 Vibrant Outburst (SOS)         -- 3 dmg + tap, hits face
+1 Heated Argument (SOS)          -- 6 dmg + 2 to face from GY exile
+
+Flex / strong alternatives:
+- Mathemagics (mythic): X=2 draws 4, X=3 draws 8 — easy 5+ mana spell
+- Brain Freeze + Flusterstorm: storm finishers if you go all-in
+- Tablet of Discovery: extra red ramp + GY enabler
+- Rapturous Moment: ritual + draw 3 fuels turn
+- Potioner's Trove: mana-of-any-color rock
+- Visionary's Dance: 3/3 flyer x2 finisher (always 5+ mana for Opus)
+- Stress Dream: 5 dmg + filter
+- Burst Lightning kicked: cheap Opus enabler at 5 mana
+- Empty the Warrens: storm finisher
